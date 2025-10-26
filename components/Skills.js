@@ -29,36 +29,63 @@ function Skills() {
       { name: 'Arduino', level: 85, color: 'from-teal-500 to-teal-600' }
     ];
 
-const tools = [
-  { name: 'Git', icon: 'git-branch' },                    // Control de versiones
-  { name: 'Visual Studio Code', icon: 'code' },           // Editor de código
-  { name: 'ProjectLibre', icon: 'calendar' },             // Gestión de proyectos
-  { name: 'Cisco Packet Tracer', icon: 'network' },       // Simulación de redes
-  { name: 'Autodesk Eagle', icon: 'cpu' },                // Diseño de circuitos electrónicos
-  { name: 'Microsoft Office 365 ', icon: 'file-text' } // Productividad
-];
+    const tools = [
+      { name: 'Git', icon: 'git-branch' },
+      { name: 'Visual Studio Code', icon: 'code' },
+      { name: 'ProjectLibre', icon: 'calendar' },
+      { name: 'Cisco Packet Tracer', icon: 'network' },
+      { name: 'Autodesk Eagle', icon: 'cpu' },
+      { name: 'Microsoft Office 365 ', icon: 'file-text' },
+      { name: 'Modelos de IA y Análisis Predictivo', icon: 'activity' },
+      { name: 'Inteligencia Artificial y Machine Learning', icon: 'brain-circuit' }
 
+
+    ];
 
     const softSkills = [
       { 
         name: 'Comunicación Efectiva', 
         icon: 'message-circle', 
-        description: 'Habilidad excepcional para transmitir ideas complejas de manera clara y comprensible, facilitando la colaboración en equipos multidisciplinarios y la presentación de resultados técnicos a audiencias diversas.'
+        description: 'Tengo la habilidad de comunicar ideas complejas de forma clara y comprensible, facilitando la colaboración en equipos multidisciplinarios y la presentación de resultados técnicos ante distintas audiencias.'
       },
       { 
         name: 'Liderazgo Colaborativo', 
         icon: 'users', 
-        description: 'Capacidad demostrada para guiar y motivar equipos de trabajo, fomentando un ambiente de colaboración y crecimiento mutuo mientras se alcanzan objetivos organizacionales.'
+        description: 'Me gusta guiar y motivar equipos de trabajo, promoviendo un ambiente de confianza, colaboración y crecimiento conjunto para alcanzar los objetivos organizacionales.'
       },
       { 
         name: 'Pensamiento Crítico', 
         icon: 'brain', 
-        description: 'Análisis profundo y sistemático de problemas complejos, evaluando múltiples perspectivas para desarrollar soluciones innovadoras y efectivas en entornos tecnológicos.'
+        description: 'Analizo los problemas desde diferentes perspectivas, buscando siempre desarrollar soluciones innovadoras, efectivas y sustentadas en un razonamiento lógico y estratégico.'
       },
       { 
         name: 'Adaptabilidad Tecnológica', 
         icon: 'refresh-cw', 
-        description: 'Flexibilidad excepcional para adaptarse rápidamente a nuevas tecnologías, metodologías y cambios en el entorno empresarial, manteniendo siempre un alto rendimiento.'
+        description: 'Me adapto con facilidad a nuevas tecnologías, metodologías y entornos de trabajo, manteniendo un alto nivel de desempeño y aprendizaje continuo.'
+      }
+    ];
+
+    // NUEVO: Compromisos Profesionales y Responsabilidad Social (va antes de Competencias)
+    const professionalCommitments = [
+      {
+        name: 'Compromiso Ético y Social',
+        icon: 'heart-handshake',
+        description: 'Estoy comprometida con ejercer mi profesión de manera ética, contribuyendo al bienestar social y promoviendo prácticas responsables en el uso de la tecnología y los datos.'
+      },
+      {
+        name: 'Impulso a la Educación STEAM',
+        icon: 'graduation-cap',
+        description: 'Creo en el poder transformador de la educación en ciencia, tecnología, ingeniería, arte y matemáticas. Promuevo la participación de más jóvenes, especialmente mujeres, en estas áreas.'
+      },
+      {
+        name: 'Aplicación Responsable de la IA',
+        icon: 'cpu',
+        description: 'Mantengo un compromiso integral con aplicar IA en gestión política, empresarial y ambiental para abordar desafíos complejos bajo principios de ética, transparencia y sostenibilidad.'
+      },
+      {
+        name: 'Sostenibilidad y Toma de Decisiones Conscientes',
+        icon: 'leaf',
+        description: 'Busco integrar soluciones tecnológicas que impulsen eficiencia operativa y responsabilidad ambiental, contribuyendo a objetivos de sostenibilidad.'
       }
     ];
 
@@ -82,11 +109,9 @@ const tools = [
                       <span className="text-sm text-[var(--text-secondary)]">{skill.level}%</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-3">
-                      <div 
+                      <div
                         className={`h-3 rounded-full bg-gradient-to-r ${skill.color} transition-all duration-1000 ease-out`}
-                        style={{ 
-                          width: animatedBars ? `${skill.level}%` : '0%' 
-                        }}
+                        style={{ width: animatedBars ? `${skill.level}%` : '0%' }}
                       ></div>
                     </div>
                   </div>
@@ -107,7 +132,29 @@ const tools = [
               </div>
             </div>
 
-            {/* Habilidades Blandas */}
+            {/* NUEVO: Compromisos Profesionales y Responsabilidad Social */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center">
+                Compromisos Profesionales y Responsabilidad Social
+              </h3>
+              <div className="grid md:grid-cols-2 gap-8">
+                {professionalCommitments.map((item, index) => (
+                  <div key={index} className="bg-white rounded-2xl p-8 card-hover shadow-lg">
+                    <div className="flex items-start gap-5">
+                      <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-[var(--secondary-color)] to-[var(--primary-color)] flex items-center justify-center flex-shrink-0">
+                        <div className={`icon-${item.icon} text-2xl text-white`}></div>
+                      </div>
+                      <div className="flex-1">
+                        <h4 className="font-bold text-[var(--text-primary)] mb-3 text-lg">{item.name}</h4>
+                        <p className="text-base text-[var(--text-secondary)] leading-relaxed">{item.description}</p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Habilidades Blandas / Competencias Profesionales */}
             <div>
               <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center">Competencias Profesionales</h3>
               <div className="grid md:grid-cols-2 gap-8">
@@ -126,6 +173,7 @@ const tools = [
                 ))}
               </div>
             </div>
+
           </div>
         </div>
       </section>

@@ -19,43 +19,53 @@ function Projects() {
     }, []);
 
     const projects = [
-      {
-        title: "Sistema CRM Funcional",
-        description: "Desarrollo de un sistema completo de gestión de relaciones con clientes, incluyendo seguimiento de leads, gestión de contactos y análisis de ventas.",
-        technologies: ["Python", "JavaScript", "MondongoDB", "React","HTML/CSS"],
-        icon: "users",
-        color: "from-blue-500 to-purple-600",
-        features: ["Gestión de contactos", "Dashboard analítico", "Reportes automatizados"],
-        hasLink: true,
-      },
-      {
-        title: "Sistema ERP Empresarial",
-        description: "Creación y dirección de un sistema integral de planificación de recursos empresariales que optimiza procesos de inventario, finanzas, recursos humanos y operaciones.",
-        technologies: ["Python", "Javascrpt", "MondongoDB", "React","HTML/CSS"],
-        icon: "building",
-        color: "from-purple-500 to-pink-600",
-        features: ["Gestión de inventario", "Control financiero", "Recursos humanos", "Reportes ejecutivos"],
-        hasLink: true,
-      },
-      {
-        title: "Robot Recolector Arduino",
-        description: "Diseño e implementación de un robot autónomo capaz de recolectar objetos utilizando sensores y algoritmos de navegación inteligente.",
-        technologies: ["Arduino", "C++", "Sensores infrarrojos", "Electrónica"],
-        icon: "cpu",
-        color: "from-green-500 to-teal-600",
-        features: ["Navegación autónoma", "Detección de objetos","Senoser Laser","Control remoto"],
-        hasLink: false
-      },
-      {
-        title: "Simulación de Redes",
-        description: "Configuración y simulación de redes complejas utilizando Cisco Packet Tracer, implementando protocolos de enrutamiento y seguridad.",
-        technologies: ["Packet Tracer", "Networking", "Cisco", "Protocolos"],
-        icon: "network",
-        color: "from-orange-500 to-red-600",
-        features: ["Configuración VLAN", "Protocolos de enrutamiento", "Seguridad de red"],
-        hasLink: false
-      }
-    ];
+  {
+    title: "Sistema CRM Funcional",
+    description: "Desarrollo de un sistema completo de gestión de relaciones con clientes, incluyendo seguimiento de leads, gestión de contactos y análisis de ventas.",
+    technologies: ["Python", "JavaScript", "MongoDB", "React", "HTML/CSS"],
+    icon: "users",
+    color: "from-blue-500 to-purple-600",
+    features: ["Gestión de contactos", "Dashboard analítico", "Reportes automatizados"],
+    hasLink: true,
+  },
+  {
+    title: "Sistema ERP Empresarial",
+    description: "Creación y dirección de un sistema integral de planificación de recursos empresariales que optimiza procesos de inventario, finanzas, recursos humanos y operaciones.",
+    technologies: ["Python", "JavaScript", "MongoDB", "React", "HTML/CSS"],
+    icon: "building",
+    color: "from-purple-500 to-pink-600",
+    features: ["Gestión de inventario", "Control financiero", "Recursos humanos", "Reportes ejecutivos"],
+    hasLink: true,
+  },
+  {
+    title: "Modelo de Reconocimiento Nutricional con IA",
+    description: "Desarrollo de un modelo de inteligencia artificial para una aplicación de alimentos que identifica productos y estima sus macronutrientes principales mediante visión computacional y modelos predictivos entrenados en Google Colab.",
+    technologies: ["Python", "Google Colab", "TensorFlow", "Machine Learning", "IA Predictiva"],
+    icon: "brain-circuit",
+    color: "from-indigo-500 to-cyan-600",
+    features: ["Reconocimiento de alimentos", "Predicción de macronutrientes", "Entrenamiento en Colab", "Modelos de IA aplicados a nutrición"],
+    hasLink: false
+  },
+  {
+    title: "Robot Recolector Arduino",
+    description: "Diseño e implementación de un robot autónomo capaz de recolectar objetos utilizando sensores y algoritmos de navegación inteligente.",
+    technologies: ["Arduino", "C++", "Sensores infrarrojos", "Electrónica"],
+    icon: "cpu",
+    color: "from-green-500 to-teal-600",
+    features: ["Navegación autónoma", "Detección de objetos", "Sensor láser", "Control remoto"],
+    hasLink: false
+  },
+  {
+    title: "Simulación de Redes",
+    description: "Configuración y simulación de redes complejas utilizando Cisco Packet Tracer, implementando protocolos de enrutamiento y seguridad.",
+    technologies: ["Packet Tracer", "Networking", "Cisco", "Protocolos"],
+    icon: "network",
+    color: "from-orange-500 to-red-600",
+    features: ["Configuración VLAN", "Protocolos de enrutamiento", "Seguridad de red"],
+    hasLink: false
+  }
+];
+
 
     return (
       <section id="proyectos" className="py-20 bg-white" data-name="projects" data-file="components/Projects.js">

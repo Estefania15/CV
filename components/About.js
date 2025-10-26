@@ -94,7 +94,7 @@ const certifications = [
 
             {/* Certificaciones */}
             <div className="mt-12">
-              <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center">Certificaciones Profesionales</h3>
+              <h3 className="text-2xl font-bold text-[var(--text-primary)] mb-8 text-center">Habilidades Técnicas en Evolución Continua</h3>
               <div className="grid md:grid-cols-2 gap-6">
                 {certifications.map((cert, index) => (
                   <div key={index} className="bg-white border border-gray-200 rounded-xl p-6 card-hover shadow-sm">
